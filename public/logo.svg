@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 44" fill="none" role="img" aria-label="Tsholotsho Bookkeeping">
+  <!-- ── Icon mark (44×44 area) ── -->
+  <rect width="44" height="44" rx="9" fill="#16a34a"/>
+
+  <!-- Book spine -->
+  <line x1="22" y1="9.5" x2="22" y2="35" stroke="white" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- Left page -->
+  <path d="M22 9.5C20 8.5 17.5 7.9 14.7 7.9S9 8.5 7 9.5V35C9 34 11.5 33.4 14.7 33.4S20 34 22 35"
+        stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Right page -->
+  <path d="M22 9.5C24 8.5 26.5 7.9 29.3 7.9S35 8.5 37 9.5V35C35 34 32.5 33.4 29.3 33.4S24 34 22 35"
+        stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Ledger lines left -->
+  <line x1="8.5" y1="15"  x2="20.5" y2="15"  stroke="white" stroke-width="1.1" stroke-linecap="round" opacity="0.5"/>
+  <line x1="8.5" y1="19.5" x2="20.5" y2="19.5" stroke="white" stroke-width="1.1" stroke-linecap="round" opacity="0.5"/>
+  <line x1="8.5" y1="24"  x2="20.5" y2="24"  stroke="white" stroke-width="1.1" stroke-linecap="round" opacity="0.5"/>
+  <line x1="8.5" y1="28.5" x2="20.5" y2="28.5" stroke="white" stroke-width="1.1" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- Ledger lines right -->
+  <line x1="23.5" y1="15"  x2="35.5" y2="15"  stroke="white" stroke-width="1.1" stroke-linecap="round" opacity="0.5"/>
+  <line x1="23.5" y1="19.5" x2="35.5" y2="19.5" stroke="white" stroke-width="1.1" stroke-linecap="round" opacity="0.5"/>
+  <line x1="23.5" y1="24"  x2="35.5" y2="24"  stroke="white" stroke-width="1.1" stroke-linecap="round" opacity="0.5"/>
+  <line x1="23.5" y1="28.5" x2="35.5" y2="28.5" stroke="white" stroke-width="1.1" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- $ accent -->
+  <text x="30" y="13.5" font-family="Arial, Helvetica, sans-serif" font-size="6" font-weight="700"
+        fill="white" text-anchor="middle" opacity="0.75">$</text>
+
+  <!-- ── Wordmark text ── -->
+  <!-- "Tsholotsho" label -->
+  <text x="54" y="17"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="10.5"
+        font-weight="400"
+        letter-spacing="0.5"
+        fill="#6b7280">Tsholotsho</text>
+
+  <!-- "Bookkeeping" bold -->
+  <text x="54" y="34"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="15"
+        font-weight="700"
+        letter-spacing="-0.2"
+        fill="#111827">Bookkeeping</text>
+</svg>
